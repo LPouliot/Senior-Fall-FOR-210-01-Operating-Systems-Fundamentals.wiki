@@ -1,5 +1,10 @@
-## Week 1: 
+## Week 1: Introduction to Operating Systems
 
+> Lectures
+>
+> Labs
+>
+> Assignments
 
 ***
 ## Week 2: 
