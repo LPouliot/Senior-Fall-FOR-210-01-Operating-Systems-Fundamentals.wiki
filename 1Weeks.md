@@ -1,6 +1,6 @@
 ## Week 1: Introduction to Operating Systems
 
-> Lectures
+> [Lectures](https://github.com/LPouliot/Senior-Fall-FOR-210-01-Operating-Systems-Fundamentals/wiki/Lecture%E2%80%9001)
 >
 > Labs
 >
