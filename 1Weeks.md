@@ -9,7 +9,7 @@
 ***
 ## Week 2: 
 
-> [Lectures](https://github.com/LPouliot/Senior-Fall-FOR-210-01-Operating-Systems-Fundamentals/wiki/Lecture%E2%80%9001)
+> [Lectures](https://github.com/LPouliot/Senior-Fall-FOR-210-01-Operating-Systems-Fundamentals/wiki/Lecture%E2%80%9002)
 >
 > Labs
 >
