@@ -2,9 +2,8 @@
 
 > [Lectures](https://github.com/LPouliot/Senior-Fall-FOR-210-01-Operating-Systems-Fundamentals/wiki/Lecture%E2%80%9001)
 >
-> Labs
->
-> Assignments
+> [Labs](https://github.com/LPouliot/Senior-Fall-FOR-210-01-Operating-Systems-Fundamentals/wiki/Lab%E2%80%9001)
+
 
 ***
 ## Week 2: 
@@ -12,8 +11,7 @@
 > [Lectures](https://github.com/LPouliot/Senior-Fall-FOR-210-01-Operating-Systems-Fundamentals/wiki/Lecture%E2%80%9002)
 >
 > Labs
->
-> Assignments
+
 
 ***
 ## Week 3: 
