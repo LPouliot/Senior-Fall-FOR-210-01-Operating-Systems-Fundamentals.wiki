@@ -1,6 +1,6 @@
 ## Week 1: Introduction to Operating Systems
 
-> [Lectures](https://github.com/LPouliot/Senior-Fall-FOR-210-01-Operating-Systems-Fundamentals/wiki/Lecture%E2%80%9001)
+> [Lecture](https://github.com/LPouliot/Senior-Fall-FOR-210-01-Operating-Systems-Fundamentals/wiki/Lecture%E2%80%9001)
 >
 > [Labs](https://github.com/LPouliot/Senior-Fall-FOR-210-01-Operating-Systems-Fundamentals/wiki/Lab%E2%80%9001)
 
@@ -8,10 +8,13 @@
 ***
 ## Week 2: 
 
-> [Lectures](https://github.com/LPouliot/Senior-Fall-FOR-210-01-Operating-Systems-Fundamentals/wiki/Lecture%E2%80%9002)
+> [Lecture-1](https://github.com/LPouliot/Senior-Fall-FOR-210-01-Operating-Systems-Fundamentals/wiki/Lecture%E2%80%9002)
 >
 > [Labs](https://github.com/LPouliot/Senior-Fall-FOR-210-01-Operating-Systems-Fundamentals/wiki/Lab%E2%80%9002)
-
+>
+> [Lecture-2](
+>
+> [Labs](
 
 ***
 ## Week 3: 
