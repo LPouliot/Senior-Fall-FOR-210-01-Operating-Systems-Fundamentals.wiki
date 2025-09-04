@@ -2,7 +2,7 @@
 
 > [Lecture](https://github.com/LPouliot/Senior-Fall-FOR-210-01-Operating-Systems-Fundamentals/wiki/Lecture%E2%80%9001)
 >
-> [Labs](https://github.com/LPouliot/Senior-Fall-FOR-210-01-Operating-Systems-Fundamentals/wiki/Lab%E2%80%9001)
+> [Lab](https://github.com/LPouliot/Senior-Fall-FOR-210-01-Operating-Systems-Fundamentals/wiki/Lab%E2%80%9001)
 
 
 ***
@@ -10,11 +10,11 @@
 
 > [Lecture-1](https://github.com/LPouliot/Senior-Fall-FOR-210-01-Operating-Systems-Fundamentals/wiki/Lecture%E2%80%9002)
 >
-> [Labs](https://github.com/LPouliot/Senior-Fall-FOR-210-01-Operating-Systems-Fundamentals/wiki/Lab%E2%80%9002)
+> [Lab](https://github.com/LPouliot/Senior-Fall-FOR-210-01-Operating-Systems-Fundamentals/wiki/Lab%E2%80%9002)
 >
 > [Lecture-2](https://github.com/LPouliot/Senior-Fall-FOR-210-01-Operating-Systems-Fundamentals/wiki/Lecture%E2%80%9002.1)
 >
-> [Labs](
+> [Lab](
 
 ***
 ## Week 3: 
