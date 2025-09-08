@@ -19,6 +19,12 @@
 ***
 ## Week 3: 
 
+> [Lecture-1](
+>
+> [Lab](
+>
+> [Lecture-2](
+> [Lab](
 
 ***
 ## Week 4: 
