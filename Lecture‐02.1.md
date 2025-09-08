@@ -6,6 +6,8 @@
 
 A `program` is a static sequence of instructions, whereas a `process` is a container for a set of resources used when executing the instance of the program.
 
+A process never consumes a CPU. Its the thread inside the process which consumes the system resources like CPU, Memory etc. 
+
 Ex:
 Calc ():
 * x = 5
@@ -56,6 +58,8 @@ Like a fancier version of Task Manager
 
 At least one thread of execution
 
+Task manager in the book: https://learning.oreilly.com/library/view/windows-internals-seventh/9780133986471/ch01.html#ch01lev2sec5
+
 
 ## Processes Handles
 
@@ -67,6 +71,8 @@ It has handles to external resources, such as files, needed during the execution
 
 
 ## Processes
+
+stack: function parameters, return addresses, and local variables
 
 It also includes the current activity, as represented by the value of the program counter and the contents of the processor’s registers
 
@@ -98,6 +104,12 @@ It is important to realize that only one process can be running on any processor
 
 <img width="933" height="422" alt="image" src="https://github.com/user-attachments/assets/c9738646-ce3f-405d-92d7-a032d3eff754" />
 
+Each process may be in one of the following states:
+* • New. The process is being created.
+* • Running. Instructions are being executed.
+* • Waiting. The process is waiting for some event to occur (such as an I/O completion or reception of a signal).
+* • Ready. The process is waiting to be assigned to a processor.
+* • Terminated. The process has finished execution.
 
 
 ## Queues
@@ -123,13 +135,15 @@ PCB is stored in the Kernel, making it harder to read
 ## Types of Processes
 
 User Processes
-
+* Any process or application run by the user
 
 System Processes (aka: Kernel Processes)
-
+* In kernel mode, not run by the user
+* Logon processes and the session manager 
 
 Service Processes
-
+* Task scheduler and print spooler services 
+* type "servies" in the computer bar to see all
 
 Environment subsystem server processes
 * Windows Subsystem for Linux (WSL)
@@ -138,7 +152,26 @@ Environment subsystem server processes
 
 ## Kernel-mode Components
 
+Familiarize with these: 
+
 <img width="923" height="405" alt="image" src="https://github.com/user-attachments/assets/3a7dd11f-4d7c-4e5a-9d48-47afadd2629f" />
+
+ntoskrnl.exe is the core Windows NT kernel executable that provides essential system services including memory management, process/thread scheduling, I/O operations, security, and hardware abstraction. In digital forensics, analyzing ntoskrnl.exe helps detect rootkits, identify Windows versions, and understand system integrity.
+
+`hal.dll (Hardware Abstraction Layer):`
+* It is a Windows kernel-mode component that provides a standardized interface between the operating system and computer hardware. It abstracts hardware-specific details like interrupt controllers, timers, and system buses, allowing the same Windows kernel to run on different hardware platforms without modification. In digital forensics, hal.dll analysis helps identify hardware configuration, detect hardware-level malware, and verify system integrity.
+
+`win32k.sys:`
+* It is a Windows kernel-mode system driver that implements the Windows subsystem's graphical user interface (GUI) and windowing functions. In digital forensics, win32k.sys is significant for analyzing GUI-based malware, understanding user interaction artifacts, and investigating graphics-related system compromises.
+
+`hvix64.exe:` 
+* is a Windows Hyper-V related executable that supports virtualization infrastructure on 64-bit Windows systems. In digital forensics, hvix64.exe analysis is important for investigating virtualization-based security bypasses, VM escape attempts, hypervisor-level malware, and understanding the virtual environment configuration of compromised systems.
+
+`ntdll.dll:`
+* is a fundamental Windows system library that provides the lowest-level user-mode interface to the Windows NT kernel. It contains native Windows NT APIs and system call wrappers that translate user-mode requests into kernel-mode system calls, serving as the bridge between user applications and ntoskrnl.exe. In digital forensics, ntdll.dll analysis is crucial for detecting API hooking, process injection attacks, and understanding how malware interacts with core Windows functionality.
+
+`kernel32.dll:`
+* is a core Windows system library that provides essential Win32 API functions for user-mode applications. It handles fundamental operations like process/thread management, file I/O, memory allocation, library loading, and system information retrieval, acting as a higher-level interface above ntdll.dll. In digital forensics, kernel32.dll analysis is vital for understanding malware behavior, detecting API hooking attacks, identifying process manipulation techniques, and analyzing how applications interact with core system functions.RetryClaude can make mistakes. Please double-check responses.
 
 
 
