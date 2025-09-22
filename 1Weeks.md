@@ -26,15 +26,18 @@
 > [Lab](
 
 ***
-## Week 4: 
+## Week 4: Processes & Threads
 
 > [Lecture-1](https://github.com/LPouliot/Senior-Fall-FOR-210-01-Operating-Systems-Fundamentals/wiki/Lecture%E2%80%9004)
 >
 > [Lab](
 
 ***
-## Week 5: 
+## Week 5: Processes & Threads
 
+> [Lecture-1](
+>
+> [Lab](
 
 
 ***
