@@ -27,8 +27,36 @@ The blocks are based on the number of bits you can cram into the processor at th
 
 ## Memory - 64-bit
 
+<img width="710" height="321" alt="image" src="https://github.com/user-attachments/assets/9093ffe6-4c83-47e1-83fa-b4dfcb8f0d48" />
 
 
+## Processes within Memory
+
+Every process has its own memory location within the RAM
+
+Separated to ensure the data is not overwritten and destroyed 
+
+<img width="338" height="382" alt="image" src="https://github.com/user-attachments/assets/1e88c1d2-cb11-477d-a010-736d153d45cf" />
+
+
+## Memory Protection
+
+
+<img width="674" height="319" alt="image" src="https://github.com/user-attachments/assets/953fcf24-4b1b-455b-909d-699251f9bce8" />
+
+
+
+## Logical versus Physical Address Space
+
+<img width="456" height="263" alt="image" src="https://github.com/user-attachments/assets/5716b15a-1d22-4dd6-9210-29dbf5d27d5a" />
+
+
+<img width="540" height="382" alt="image" src="https://github.com/user-attachments/assets/f65f663a-b609-4aa6-872f-229cbf5ca74b" />
+
+
+## Logical Versus Physical Address Space
+
+<img width="556" height="293" alt="image" src="https://github.com/user-attachments/assets/64ccc94f-5e67-4ff1-8976-373f6dd770be" />
 
 
 
