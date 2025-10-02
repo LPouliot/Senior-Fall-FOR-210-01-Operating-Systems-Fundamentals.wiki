@@ -29,7 +29,7 @@ For RAM:
 
 * 2^64 addresses = 16 exabytes 
 
-<img width="4032" height="3024" alt="image" src="https://github.com/user-attachments/assets/f99880fa-c497-4fea-8d26-994678e43373" />
+<img width="1075" height="429" alt="image" src="https://github.com/user-attachments/assets/90fd7cee-9c26-470a-92f0-7738b6908dfb" />
 
 <img width="875" height="652" alt="image" src="https://github.com/user-attachments/assets/200c145c-46c8-4e6c-bd12-7d8eaa9c4562" />
 
