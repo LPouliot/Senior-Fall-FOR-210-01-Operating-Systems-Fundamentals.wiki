@@ -56,8 +56,15 @@
 > [Lab](
 
 ***
-## Week 7: 
+## Week 7: Physical & Virtual Memory
 
+> [Lecture-1](
+>
+> [Lab](
+>
+> [Lecture-2](
+>
+> [Lab](
 
 ***
 ## Week 8: 
