@@ -94,6 +94,21 @@ Protection - for the executable code of an execution, there is read and executio
 
 ## Page Protection
 
+<img width="810" height="377" alt="image" src="https://github.com/user-attachments/assets/32ee11fb-42e0-47e7-9f7c-753f56b5e74b" />
+
+
+## Page Protection
+
+<img width="945" height="354" alt="image" src="https://github.com/user-attachments/assets/3b91381b-3546-4f36-a0f6-a6fadb5be84c" />
+
+
+## VirtualAlloc 
+
+VirtualAlloc function
+
+https://learn.microsoft.com/en-us/windows/win32/api/memoryapi/nf-memoryapi-virtualalloc?redirectedfrom=MSDN
+
+<img width="435" height="424" alt="image" src="https://github.com/user-attachments/assets/7cbb500d-80a0-47bb-a469-3f3e53ee6a00" />
 
 
 
