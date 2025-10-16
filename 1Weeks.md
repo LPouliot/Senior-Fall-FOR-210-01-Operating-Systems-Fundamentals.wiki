@@ -67,7 +67,11 @@
 > [Lab](
 
 ***
-## Week 8: 
+## Week 8: Physical & Virtual Memory
+
+> [Lecture-1](https://github.com/LPouliot/Senior-Fall-FOR-210-01-Operating-Systems-Fundamentals/wiki/Lecture%E2%80%9008)
+>
+> [Lab](
 
 
 ***
