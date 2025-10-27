@@ -75,12 +75,19 @@
 
 
 ***
-## Week 9: 
+## Week 9: Midterm
 
 
 ***
-## Week 10: 
+## Week 10: Security & Networking
 
+> [Lecture-1](
+>
+> [Lab](
+>
+> [Lecture-2](
+>
+> [Lab](
 
 ***
 ## Week 11: 
