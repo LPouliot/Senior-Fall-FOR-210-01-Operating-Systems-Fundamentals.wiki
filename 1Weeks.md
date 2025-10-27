@@ -85,7 +85,7 @@
 >
 > [Lab](
 >
-> [Lecture-2](
+> [Lecture-2](https://github.com/LPouliot/Senior-Fall-FOR-210-01-Operating-Systems-Fundamentals/wiki/Lecture%E2%80%9010.1)
 >
 > [Lab](
 
