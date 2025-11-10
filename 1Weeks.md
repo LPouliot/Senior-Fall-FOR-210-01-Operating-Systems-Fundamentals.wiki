@@ -90,12 +90,26 @@
 > [Lab](
 
 ***
-## Week 11: 
+## Week 11: Security & Networking 
 
+> [Lecture-1](
+>
+> [Lab](
+>
+> [Lecture-2](
+>
+> [Lab](
 
 ***
-## Week 12: 
+## Week 12: Virtualization, Emulation, & Sandboxing
 
+> [Lecture-1](
+>
+> [Lab](
+>
+> [Lecture-2](
+>
+> [Lab](
 
 ***
 ## Week 13: 
